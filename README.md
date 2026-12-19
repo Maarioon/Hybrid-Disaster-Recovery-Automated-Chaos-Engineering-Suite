@@ -1,6 +1,6 @@
 # Hybrid Disaster Recovery & Automated Chaos Engineering Suite
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Prove availability instead of claiming it: VPN-connected hybrid environment, cross-region backups, FIS fault injection and measured RTO/RPO.
 
